@@ -1,0 +1,14 @@
+pandas
+requests
+pyahocorasick
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+ipykernel
+nbconvert
+nbformat
+matplotlib
+seaborn
+streamlit
+plotly
