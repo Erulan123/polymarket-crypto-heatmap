@@ -2,7 +2,7 @@ name: Poll Polymarket crypto markets
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */2 * * *" # every 2 hours
   workflow_dispatch: {}   # trigger a run manually from the Actions tab
 
 jobs:
