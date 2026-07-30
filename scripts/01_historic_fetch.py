@@ -1,31 +1,16 @@
-# ---------- Description ----------
-
 """
-One-time (but resumable) historic crawl of Polymarket markets via the gamma
-keyset API, ordered by id from highest to lowest (newest to oldest).
+One-time historic crawl of Polymarket markets (gamma keyset API), newest-to-
+oldest by id. One crawl per status. Resumes automatically on rerun; --fresh
+starts over.
 
-There is exactly one crawl per status ("open" / "closed"). Rerunning the
-script resumes automatically from the last saved checkpoint; --fresh wipes
-that status's data and state so it starts over from scratch.
+Writes CHUNK_SIZE-line files (open_001.jsonl, open_002.jsonl, ...) so only
+the current chunk ever needs trimming on restart. The state file holds one
+checkpoint (cursor, chunk position, totals), rewritten atomically after
+every page - a crash can only ever cost the one page in flight.
 
-Data is written in CHUNK_SIZE-sized files (open_001.jsonl, open_002.jsonl,
-...) instead of one giant growing file, so only the chunk currently being
-written can ever need trimming on restart -- every earlier chunk already has
-exactly CHUNK_SIZE confirmed lines and is never touched again.
-
-The state file holds exactly one checkpoint: the current cursor, chunk
-position, and totals. Every page fetched (LIMIT markets) is written to the
-chunk file, fsynced, and the state file is atomically rewritten (temp file +
-rename) to match -- so the two are always in sync, and a crash can only ever
-cost you the one page in flight. Safe to interrupt and rerun any time.
-
-first_started_at is recorded the moment the run begins -- before the first
-request is even sent, not after it succeeds. update_fetch.py's first (bootstrap)
-run uses this timestamp as its cutoff and re-sweeps everything with
-updatedAt > first_started_at. Recording it before the crawl makes any request
-guarantees that window covers every market that could have changed while the
-crawl was in flight, even one that changes mid-crawl and gets passed over by
-the id-ordered pagination.
+first_started_at is recorded before the first request goes out, not after
+the crawl finishes - 02_update_fetch.py's first run uses it as its cutoff,
+so it re-sweeps anything that changed while this crawl was still running.
 
 CLI usage:
     python 01_historic_fetch.py --status open
@@ -37,8 +22,6 @@ Programmatic usage:
     historic_fetch = import_module("01_historic_fetch")
     historic_fetch.fetch_historic_markets(status="open")
 """
-
-# ---------- Imports ----------
 
 import argparse
 import json
@@ -72,10 +55,7 @@ def state_path(status):
 
 
 def now_iso():
-    """UTC, timezone-aware ISO 8601 -- independent of the machine's local
-    clock/timezone setting or apparent location (VPN etc.). Every timestamp
-    in this pipeline is anchored to UTC so comparisons stay correct no matter
-    where the script runs."""
+    """UTC ISO 8601, independent of the machine's local timezone."""
     return datetime.now(timezone.utc).isoformat()
 
 
@@ -90,10 +70,8 @@ def load_state(status):
 
 
 def save_state(state):
-    """Atomically overwrites the state file with this one checkpoint (temp
-    file + rename) -- the file never grows, so checkpointing after every
-    single page costs one small write, not an ever-growing log. Windows can
-    momentarily lock the destination during the rename, so retry briefly."""
+    """Atomic overwrite (temp file + rename). Retries briefly since Windows
+    can momentarily lock the destination during rename."""
     os.makedirs(STATE_DIR, exist_ok=True)
     path = state_path(state["status"])
     tmp = path + ".tmp"
@@ -141,10 +119,9 @@ def count_lines(path):
 
 
 def trim_chunk_file(path, expected_lines):
-    """Trim the chunk file we're resuming into back to exactly the number of
-    lines the last checkpoint confirmed, discarding any unconfirmed tail left
-    by a previous interrupted run. Done atomically so a crash mid-trim can't
-    corrupt the file."""
+    """Trims back to the last confirmed line count, discarding any
+    unconfirmed tail from an interrupted run. Atomic, so a crash mid-trim
+    can't corrupt the file."""
     lines_present = count_lines(path)
     if lines_present == expected_lines:
         return
@@ -162,8 +139,8 @@ def trim_chunk_file(path, expected_lines):
 
 
 def clean_run(status):
-    """Deletes every data chunk and the state file for this status, so the
-    next call starts from scratch instead of resuming."""
+    """Deletes this status's data chunks and state file so the next run
+    starts from scratch."""
     removed = []
     data_dir = os.path.join(DATA_DIR, status)
     prefix = f"{status}_"
@@ -213,9 +190,9 @@ def fetch_page(session, closed_str, after_cursor=None):
 
 
 def fetch_historic_markets(status, chunk_size=CHUNK_SIZE, progress_every=PROGRESS_EVERY, fresh=False):
-    """Crawls every market of the given status, newest-by-id first, picking
-    up wherever this status last left off (or starting over if fresh=True).
-    Returns a small summary dict so callers don't have to parse stdout."""
+    """Crawls every market of the given status, newest-by-id first, resuming
+    from the last checkpoint (or starting over if fresh=True). Returns a
+    summary dict."""
     closed_str = "true" if status == "closed" else "false"
     os.makedirs(os.path.join(DATA_DIR, status), exist_ok=True)
 
@@ -227,15 +204,14 @@ def fetch_historic_markets(status, chunk_size=CHUNK_SIZE, progress_every=PROGRES
         print(f"{status}: already fully fetched ({state['total_fetched']} markets). Nothing to do.")
         return {"status": status, "total_fetched": state["total_fetched"], "done": True}
 
-    # Recorded now, before the first request goes out -- see module docstring.
+    # recorded before the first request goes out - see module docstring
     first_started_at = state["first_started_at"] if state else now_iso()
     after_cursor = state["next_cursor"] if state else None
     total_fetched = state["total_fetched"] if state else 0
     chunk_index = state["chunk_index"] if state else 1
     lines_in_chunk = state["lines_in_chunk"] if state else 0
 
-    # Trim the chunk we're resuming into back to exactly what the last
-    # checkpoint confirmed, then roll over to a fresh chunk if that one was full.
+    # trim to the last checkpoint, then roll over if that chunk was already full
     trim_chunk_file(chunk_path(status, chunk_index), lines_in_chunk)
     if lines_in_chunk >= chunk_size:
         chunk_index += 1

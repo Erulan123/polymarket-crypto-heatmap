@@ -1,0 +1,22 @@
+name: Poll Polymarket crypto markets
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}   # trigger a run manually from the Actions tab
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r scripts/github_requirements.txt
+
+      - run: python scripts/05_run_pipeline.py --target remote --status both
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}

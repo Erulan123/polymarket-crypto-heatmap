@@ -1,0 +1,300 @@
+{"market_cap_rank": 1, "id": "bitcoin", "name": "Bitcoin", "symbol": "BTC", "market_cap": 1292332608562}
+{"market_cap_rank": 2, "id": "ethereum", "name": "Ethereum", "symbol": "ETH", "market_cap": 226652681675}
+{"market_cap_rank": 3, "id": "tether", "name": "Tether", "symbol": "USDT", "market_cap": 184026152636}
+{"market_cap_rank": 4, "id": "binancecoin", "name": "BNB", "symbol": "BNB", "market_cap": 75833689834}
+{"market_cap_rank": 5, "id": "usd-coin", "name": "USDC", "symbol": "USDC", "market_cap": 72542496237}
+{"market_cap_rank": 6, "id": "ripple", "name": "XRP", "symbol": "XRP", "market_cap": 68749209260}
+{"market_cap_rank": 7, "id": "solana", "name": "Solana", "symbol": "SOL", "market_cap": 43594127680}
+{"market_cap_rank": 8, "id": "tron", "name": "TRON", "symbol": "TRX", "market_cap": 31425377585}
+{"market_cap_rank": 9, "id": "figure-heloc", "name": "Figure Heloc", "symbol": "FIGR_HELOC", "market_cap": 21189353411}
+{"market_cap_rank": 17, "id": "whitebit", "name": "WhiteBIT Coin", "symbol": "WBT", "market_cap": 16513697285}
+{"market_cap_rank": 10, "id": "hyperliquid", "name": "Hyperliquid", "symbol": "HYPE", "market_cap": 12987098299}
+{"market_cap_rank": 11, "id": "dogecoin", "name": "Dogecoin", "symbol": "DOGE", "market_cap": 11124896091}
+{"market_cap_rank": 12, "id": "usds", "name": "USDS", "symbol": "USDS", "market_cap": 9850127489}
+{"market_cap_rank": 13, "id": "rain", "name": "Rain", "symbol": "RAIN", "market_cap": 9633749538}
+{"market_cap_rank": 14, "id": "leo-token", "name": "LEO Token", "symbol": "LEO", "market_cap": 8940814868}
+{"market_cap_rank": 15, "id": "zcash", "name": "Zcash", "symbol": "ZEC", "market_cap": 8181911234}
+{"market_cap_rank": 16, "id": "monero", "name": "Monero", "symbol": "XMR", "market_cap": 6903839847}
+{"market_cap_rank": 18, "id": "chainlink", "name": "Chainlink", "symbol": "LINK", "market_cap": 6278237620}
+{"market_cap_rank": 19, "id": "cardano", "name": "Cardano", "symbol": "ADA", "market_cap": 6159343269}
+{"market_cap_rank": 20, "id": "stellar", "name": "Stellar", "symbol": "XLM", "market_cap": 6088175685}
+{"market_cap_rank": 21, "id": "canton-network", "name": "Canton", "symbol": "CC", "market_cap": 4799831905}
+{"market_cap_rank": 22, "id": "dai", "name": "Dai", "symbol": "DAI", "market_cap": 4643959913}
+{"market_cap_rank": 23, "id": "bitcoin-cash", "name": "Bitcoin Cash", "symbol": "BCH", "market_cap": 4200337186}
+{"market_cap_rank": 24, "id": "usd1-wlfi", "name": "USD1", "symbol": "USD1", "market_cap": 4130094477}
+{"market_cap_rank": 25, "id": "the-open-network", "name": "Gram (prev. Toncoin)", "symbol": "GRAM", "market_cap": 4123653331}
+{"market_cap_rank": 26, "id": "ethena-usde", "name": "Ethena USDe", "symbol": "USDE", "market_cap": 3976521151}
+{"market_cap_rank": 27, "id": "litecoin", "name": "Litecoin", "symbol": "LTC", "market_cap": 3610695428}
+{"market_cap_rank": 28, "id": "global-dollar", "name": "Global Dollar", "symbol": "USDG", "market_cap": 3277957175}
+{"market_cap_rank": 29, "id": "hedera-hashgraph", "name": "Hedera", "symbol": "HBAR", "market_cap": 3083272807}
+{"market_cap_rank": 30, "id": "hashnote-usyc", "name": "Circle USYC", "symbol": "USYC", "market_cap": 2955639885}
+{"market_cap_rank": 32, "id": "shiba-inu", "name": "Shiba Inu", "symbol": "SHIB", "market_cap": 2931012849}
+{"market_cap_rank": 31, "id": "avalanche-2", "name": "Avalanche", "symbol": "AVAX", "market_cap": 2927599081}
+{"market_cap_rank": 33, "id": "sui", "name": "Sui", "symbol": "SUI", "market_cap": 2884623706}
+{"market_cap_rank": 34, "id": "paypal-usd", "name": "PayPal USD", "symbol": "PYUSD", "market_cap": 2685578359}
+{"market_cap_rank": 35, "id": "crypto-com-chain", "name": "Cronos", "symbol": "CRO", "market_cap": 2669504404}
+{"market_cap_rank": 36, "id": "blackrock-usd-institutional-digital-liquidity-fund", "name": "BlackRock USD Institutional Digital Liquidity Fund", "symbol": "BUIDL", "market_cap": 2636982101}
+{"market_cap_rank": 37, "id": "tether-gold", "name": "Tether Gold", "symbol": "XAUT", "market_cap": 2483739533}
+{"market_cap_rank": 38, "id": "near", "name": "NEAR Protocol", "symbol": "NEAR", "market_cap": 2333358775}
+{"market_cap_rank": 39, "id": "uniswap", "name": "Uniswap", "symbol": "UNI", "market_cap": 2294645768}
+{"market_cap_rank": 40, "id": "ondo-us-dollar-yield", "name": "Ondo US Dollar Yield", "symbol": "USDY", "market_cap": 2154430493}
+{"market_cap_rank": 41, "id": "ondo-finance", "name": "Ondo", "symbol": "ONDO", "market_cap": 1867997963}
+{"market_cap_rank": 42, "id": "bittensor", "name": "Bittensor", "symbol": "TAO", "market_cap": 1840698987}
+{"market_cap_rank": 43, "id": "pax-gold", "name": "PAX Gold", "symbol": "PAXG", "market_cap": 1802186138}
+{"market_cap_rank": 44, "id": "world-liberty-financial", "name": "World Liberty Financial", "symbol": "WLFI", "market_cap": 1776006068}
+{"market_cap_rank": 45, "id": "okb", "name": "OKB", "symbol": "OKB", "market_cap": 1748235477}
+{"market_cap_rank": 46, "id": "aster-2", "name": "Aster", "symbol": "ASTER", "market_cap": 1685706260}
+{"market_cap_rank": 47, "id": "memecore", "name": "MemeCore", "symbol": "M", "market_cap": 1662499630}
+{"market_cap_rank": 48, "id": "htx-dao", "name": "HTX DAO", "symbol": "HTX", "market_cap": 1645483342}
+{"market_cap_rank": 49, "id": "ripple-usd", "name": "Ripple USD", "symbol": "RLUSD", "market_cap": 1589794541}
+{"market_cap_rank": 50, "id": "usdd", "name": "USDD", "symbol": "USDD", "market_cap": 1551537686}
+{"market_cap_rank": 51, "id": "aave", "name": "Aave", "symbol": "AAVE", "market_cap": 1420388554}
+{"market_cap_rank": 52, "id": "falcon-finance", "name": "Falcon USD", "symbol": "USDF", "market_cap": 1419571189}
+{"market_cap_rank": 53, "id": "polkadot", "name": "Polkadot", "symbol": "DOT", "market_cap": 1382010476}
+{"market_cap_rank": 54, "id": "sky", "name": "Sky", "symbol": "SKY", "market_cap": 1362198064}
+{"market_cap_rank": 55, "id": "mantle", "name": "Mantle", "symbol": "MNT", "market_cap": 1359774285}
+{"market_cap_rank": 56, "id": "bfusd", "name": "BFUSD", "symbol": "BFUSD", "market_cap": 1318496320}
+{"market_cap_rank": 57, "id": "morpho", "name": "Morpho", "symbol": "MORPHO", "market_cap": 1293989844}
+{"market_cap_rank": 58, "id": "worldcoin-wld", "name": "Worldcoin", "symbol": "WLD", "market_cap": 1289214983}
+{"market_cap_rank": 59, "id": "internet-computer", "name": "Internet Computer", "symbol": "ICP", "market_cap": 1205485911}
+{"market_cap_rank": 60, "id": "bitget-token", "name": "Bitget Token", "symbol": "BGB", "market_cap": 1164814721}
+{"market_cap_rank": 61, "id": "pepe", "name": "Pepe", "symbol": "PEPE", "market_cap": 1158147008}
+{"market_cap_rank": 62, "id": "usdgo", "name": "USDGO", "symbol": "USDGO", "market_cap": 1107768426}
+{"market_cap_rank": 63, "id": "united-stables", "name": "United Stables", "symbol": "U", "market_cap": 1070204680}
+{"market_cap_rank": 64, "id": "ethereum-classic", "name": "Ethereum Classic", "symbol": "ETC", "market_cap": 1059773046}
+{"market_cap_rank": 65, "id": "audiera", "name": "Audiera", "symbol": "BEAT", "market_cap": 1044286714}
+{"market_cap_rank": 67, "id": "stable-2", "name": "\u200b\u200bStable", "symbol": "STABLE", "market_cap": 987873006}
+{"market_cap_rank": 68, "id": "blockchain-capital", "name": "Blockchain Capital", "symbol": "BCAP", "market_cap": 967706188}
+{"market_cap_rank": 69, "id": "quant-network", "name": "Quant", "symbol": "QNT", "market_cap": 926494405}
+{"market_cap_rank": 70, "id": "kucoin-shares", "name": "KuCoin", "symbol": "KCS", "market_cap": 907152179}
+{"market_cap_rank": 71, "id": "pi-network", "name": "Pi Network", "symbol": "PI", "market_cap": 902450636}
+{"market_cap_rank": 73, "id": "janus-henderson-anemoy-treasury-fund", "name": "Janus Henderson Anemoy Treasury Fund", "symbol": "JTRSY", "market_cap": 870230095}
+{"market_cap_rank": 74, "id": "just", "name": "JUST", "symbol": "JST", "market_cap": 852009811}
+{"market_cap_rank": 75, "id": "ethena", "name": "Ethena", "symbol": "ENA", "market_cap": 822288737}
+{"market_cap_rank": 76, "id": "superstate-short-duration-us-government-securities-fund-ustb", "name": "Invesco Short Duration US Government Securities Fund", "symbol": "USTB", "market_cap": 820872142}
+{"market_cap_rank": 77, "id": "polygon-ecosystem-token", "name": "POL (ex-MATIC)", "symbol": "POL", "market_cap": 818662813}
+{"market_cap_rank": 78, "id": "kaspa", "name": "Kaspa", "symbol": "KAS", "market_cap": 775645506}
+{"market_cap_rank": 79, "id": "render-token", "name": "Render", "symbol": "RENDER", "market_cap": 764628209}
+{"market_cap_rank": 80, "id": "algorand", "name": "Algorand", "symbol": "ALGO", "market_cap": 752390950}
+{"market_cap_rank": 81, "id": "nexo", "name": "NEXO", "symbol": "NEXO", "market_cap": 742594290}
+{"market_cap_rank": 82, "id": "cosmos", "name": "Cosmos Hub", "symbol": "ATOM", "market_cap": 721889144}
+{"market_cap_rank": 83, "id": "pump-fun", "name": "Pump.fun", "symbol": "PUMP", "market_cap": 712484574}
+{"market_cap_rank": 84, "id": "gatechain-token", "name": "Gate", "symbol": "GT", "market_cap": 711574403}
+{"market_cap_rank": 85, "id": "janus-henderson-anemoy-aaa-clo-fund", "name": "Janus Henderson Anemoy AAA CLO Fund", "symbol": "JAAA", "market_cap": 685600762}
+{"market_cap_rank": 86, "id": "gho", "name": "GHO", "symbol": "GHO", "market_cap": 648332144}
+{"market_cap_rank": 87, "id": "beldex", "name": "Beldex", "symbol": "BDX", "market_cap": 648119935}
+{"market_cap_rank": 88, "id": "bianrensheng", "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)", "symbol": "\u5e01\u5b89\u4eba\u751f", "market_cap": 628466670}
+{"market_cap_rank": 89, "id": "venice-token", "name": "Venice Token", "symbol": "VVV", "market_cap": 622921494}
+{"market_cap_rank": 90, "id": "jupiter-exchange-solana", "name": "Jupiter", "symbol": "JUP", "market_cap": 617239129}
+{"market_cap_rank": 91, "id": "ylds", "name": "YLDS", "symbol": "YLDS", "market_cap": 599517632}
+{"market_cap_rank": 92, "id": "filecoin", "name": "Filecoin", "symbol": "FIL", "market_cap": 592179842}
+{"market_cap_rank": 93, "id": "xdce-crowd-sale", "name": "XDC Network", "symbol": "XDC", "market_cap": 562297459}
+{"market_cap_rank": 94, "id": "flare-networks", "name": "Flare", "symbol": "FLR", "market_cap": 557517872}
+{"market_cap_rank": 95, "id": "usual-usd", "name": "Usual USD", "symbol": "USD0", "market_cap": 553153755}
+{"market_cap_rank": 96, "id": "arbitrum", "name": "Arbitrum", "symbol": "ARB", "market_cap": 543776224}
+{"market_cap_rank": 66, "id": "eutbl", "name": "Spiko EU T-Bills Money Market Fund", "symbol": "EUTBL", "market_cap": 542706022}
+{"market_cap_rank": 97, "id": "lighter", "name": "Lighter", "symbol": "LIT", "market_cap": 525255524}
+{"market_cap_rank": 98, "id": "usx", "name": "USX", "symbol": "USX", "market_cap": 522736350}
+{"market_cap_rank": 99, "id": "aptos", "name": "Aptos", "symbol": "APT", "market_cap": 512860913}
+{"market_cap_rank": 100, "id": "injective-protocol", "name": "Injective", "symbol": "INJ", "market_cap": 509835591}
+{"market_cap_rank": 101, "id": "true-usd", "name": "TrueUSD", "symbol": "TUSD", "market_cap": 492528550}
+{"market_cap_rank": 102, "id": "a7a5", "name": "A7A5", "symbol": "A7A5", "market_cap": 482099954}
+{"market_cap_rank": 103, "id": "hash-2", "name": "Provenance Blockchain", "symbol": "HASH", "market_cap": 476544000}
+{"market_cap_rank": 216, "id": "talus", "name": "Talus", "symbol": "US", "market_cap": 464363082}
+{"market_cap_rank": 104, "id": "hastra-prime", "name": "Hastra PRIME", "symbol": "PRIME", "market_cap": 457095041}
+{"market_cap_rank": 105, "id": "pancakeswap-token", "name": "PancakeSwap", "symbol": "CAKE", "market_cap": 451051802}
+{"market_cap_rank": 106, "id": "euro-coin", "name": "EURC", "symbol": "EURC", "market_cap": 433285899}
+{"market_cap_rank": 107, "id": "dash", "name": "Dash", "symbol": "DASH", "market_cap": 416316375}
+{"market_cap_rank": 108, "id": "ousg", "name": "Ondo Short-Term U.S. Government Bond Fund", "symbol": "OUSG", "market_cap": 408977304}
+{"market_cap_rank": 109, "id": "aerodrome-finance", "name": "Aerodrome Finance", "symbol": "AERO", "market_cap": 404926534}
+{"market_cap_rank": 110, "id": "vechain", "name": "VeChain", "symbol": "VET", "market_cap": 400871025}
+{"market_cap_rank": 111, "id": "ether-fi", "name": "Ether.fi", "symbol": "ETHFI", "market_cap": 397190832}
+{"market_cap_rank": 170, "id": "dexe", "name": "DeXe", "symbol": "DEXE", "market_cap": 390698303}
+{"market_cap_rank": 112, "id": "pudgy-penguins", "name": "Pudgy Penguins", "symbol": "PENGU", "market_cap": 390293375}
+{"market_cap_rank": 113, "id": "official-trump", "name": "Official Trump", "symbol": "TRUMP", "market_cap": 388707939}
+{"market_cap_rank": 114, "id": "virtual-protocol", "name": "Virtuals Protocol", "symbol": "VIRTUAL", "market_cap": 386778041}
+{"market_cap_rank": 115, "id": "fetch-ai", "name": "Artificial Superintelligence Alliance", "symbol": "FET", "market_cap": 355300535}
+{"market_cap_rank": 116, "id": "usdtb", "name": "USDtb", "symbol": "USDTB", "market_cap": 354201168}
+{"market_cap_rank": 117, "id": "sun-token", "name": "Sun Token", "symbol": "SUN", "market_cap": 352413486}
+{"market_cap_rank": 118, "id": "first-digital-usd", "name": "First Digital USD", "symbol": "FDUSD", "market_cap": 346231896}
+{"market_cap_rank": 119, "id": "pyth-network", "name": "Pyth Network", "symbol": "PYTH", "market_cap": 338616142}
+{"market_cap_rank": 120, "id": "midnight-3", "name": "Midnight", "symbol": "NIGHT", "market_cap": 324562052}
+{"market_cap_rank": 121, "id": "celestia", "name": "Celestia", "symbol": "TIA", "market_cap": 321929920}
+{"market_cap_rank": 122, "id": "kinesis-gold", "name": "Kinesis Gold", "symbol": "KAU", "market_cap": 315271914}
+{"market_cap_rank": 123, "id": "curve-dao-token", "name": "Curve DAO", "symbol": "CRV", "market_cap": 311537501}
+{"market_cap_rank": 124, "id": "lido-dao", "name": "Lido DAO", "symbol": "LDO", "market_cap": 311245275}
+{"market_cap_rank": 125, "id": "spx6900", "name": "SPX6900", "symbol": "SPX", "market_cap": 309732969}
+{"market_cap_rank": 126, "id": "unibase", "name": "Unibase", "symbol": "UB", "market_cap": 309131142}
+{"market_cap_rank": 127, "id": "layerzero", "name": "LayerZero", "symbol": "ZRO", "market_cap": 302817124}
+{"market_cap_rank": 128, "id": "sei-network", "name": "Sei", "symbol": "SEI", "market_cap": 300538343}
+{"market_cap_rank": 129, "id": "terra-luna", "name": "Terra Luna Classic", "symbol": "LUNC", "market_cap": 299778441}
+{"market_cap_rank": 130, "id": "jito-governance-token", "name": "Jito", "symbol": "JTO", "market_cap": 295368841}
+{"market_cap_rank": 131, "id": "apxusd", "name": "apxUSD", "symbol": "APXUSD", "market_cap": 289869066}
+{"market_cap_rank": 132, "id": "gnosis", "name": "Gnosis", "symbol": "GNO", "market_cap": 282739562}
+{"market_cap_rank": 133, "id": "antfun", "name": "AntFun", "symbol": "ANTFUN", "market_cap": 277736350}
+{"market_cap_rank": 134, "id": "olympus", "name": "Olympus", "symbol": "OHM", "market_cap": 277527276}
+{"market_cap_rank": 1835, "id": "ctoc", "name": "CTOC", "symbol": "CTOC", "market_cap": 274049495}
+{"market_cap_rank": 135, "id": "bonk", "name": "Bonk", "symbol": "BONK", "market_cap": 273186401}
+{"market_cap_rank": 136, "id": "bittorrent", "name": "BitTorrent", "symbol": "BTT", "market_cap": 270174061}
+{"market_cap_rank": 137, "id": "apenft", "name": "AINFT", "symbol": "NFT", "market_cap": 265944663}
+{"market_cap_rank": 1658, "id": "bytecoin", "name": "Bytecoin", "symbol": "BCN", "market_cap": 265763830}
+{"market_cap_rank": 138, "id": "bitcoin-cash-sv", "name": "Bitcoin SV", "symbol": "BSV", "market_cap": 264721578}
+{"market_cap_rank": 139, "id": "pendle", "name": "Pendle", "symbol": "PENDLE", "market_cap": 254179224}
+{"market_cap_rank": 140, "id": "blockstack", "name": "Stacks", "symbol": "STX", "market_cap": 253065114}
+{"market_cap_rank": 141, "id": "reallink", "name": "RealLink", "symbol": "REAL", "market_cap": 249928744}
+{"market_cap_rank": 252, "id": "immutable-x", "name": "Immutable", "symbol": "IMX", "market_cap": 249408389}
+{"market_cap_rank": 142, "id": "onyc", "name": "OnRe Tokenized Reinsurance", "symbol": "ONYC", "market_cap": 249260745}
+{"market_cap_rank": 258, "id": "quack-ai", "name": "Quack AI", "symbol": "Q", "market_cap": 249023399}
+{"market_cap_rank": 143, "id": "kite-2", "name": "Kite", "symbol": "KITE", "market_cap": 246943503}
+{"market_cap_rank": 144, "id": "kaito", "name": "KAITO", "symbol": "KAITO", "market_cap": 245710395}
+{"market_cap_rank": 145, "id": "monad", "name": "Monad", "symbol": "MON", "market_cap": 245223519}
+{"market_cap_rank": 146, "id": "tezos", "name": "Tezos", "symbol": "XTZ", "market_cap": 244197108}
+{"market_cap_rank": 613, "id": "collector-crypt", "name": "Collector Crypt", "symbol": "CARDS", "market_cap": 241907160}
+{"market_cap_rank": 147, "id": "conflux-token", "name": "Conflux", "symbol": "CFX", "market_cap": 231219629}
+{"market_cap_rank": 149, "id": "plasma", "name": "Plasma", "symbol": "XPL", "market_cap": 224250569}
+{"market_cap_rank": 150, "id": "frax", "name": "Legacy Frax Dollar", "symbol": "FRAX", "market_cap": 220328425}
+{"market_cap_rank": 151, "id": "fgrs-figure-tokenized-stock", "name": "FGRS (Figure Tokenized Stock)", "symbol": "FGRS", "market_cap": 218752349}
+{"market_cap_rank": 152, "id": "bc-token", "name": "BCGame Coin", "symbol": "BC", "market_cap": 218597303}
+{"market_cap_rank": 153, "id": "jasmycoin", "name": "JasmyCoin", "symbol": "JASMY", "market_cap": 216625450}
+{"market_cap_rank": 154, "id": "grass", "name": "Grass", "symbol": "GRASS", "market_cap": 215711189}
+{"market_cap_rank": 155, "id": "bnb48-club-token", "name": "KOGE", "symbol": "KOGE", "market_cap": 214998493}
+{"market_cap_rank": 156, "id": "doublezero", "name": "DoubleZero", "symbol": "2Z", "market_cap": 214973876}
+{"market_cap_rank": 158, "id": "floki", "name": "FLOKI", "symbol": "FLOKI", "market_cap": 213476675}
+{"market_cap_rank": 168, "id": "syrup", "name": "Maple Finance", "symbol": "SYRUP", "market_cap": 212958621}
+{"market_cap_rank": 159, "id": "optimism", "name": "Optimism", "symbol": "OP", "market_cap": 211129908}
+{"market_cap_rank": 157, "id": "kinesis-silver", "name": "Kinesis Silver", "symbol": "KAG", "market_cap": 211056505}
+{"market_cap_rank": 160, "id": "crvusd", "name": "crvUSD", "symbol": "CRVUSD", "market_cap": 210615336}
+{"market_cap_rank": 161, "id": "velvet", "name": "Velvet", "symbol": "VELVET", "market_cap": 209800586}
+{"market_cap_rank": 162, "id": "agora-dollar", "name": "AUSD", "symbol": "AUSD", "market_cap": 207959201}
+{"market_cap_rank": 418, "id": "apriori", "name": "aPriori", "symbol": "APR", "market_cap": 207648173}
+{"market_cap_rank": 163, "id": "decred", "name": "Decred", "symbol": "DCR", "market_cap": 203828998}
+{"market_cap_rank": 165, "id": "grx-chain", "name": "GRX Chain", "symbol": "GRX", "market_cap": 202588321}
+{"market_cap_rank": 164, "id": "tradable-na-rent-financing-platform-sstn", "name": "Tradable NA Rent Financing Platform SSTN", "symbol": "PC0000031", "market_cap": 202500000}
+{"market_cap_rank": 166, "id": "starknet", "name": "Starknet", "symbol": "STRK", "market_cap": 202165499}
+{"market_cap_rank": 167, "id": "ape-and-pepe", "name": "Ape and Pepe", "symbol": "APEPE", "market_cap": 200877883}
+{"market_cap_rank": 169, "id": "coco-2", "name": "coco", "symbol": "COCO", "market_cap": 193847370}
+{"market_cap_rank": 171, "id": "vaneck-treasury-fund", "name": "VanEck Treasury Fund", "symbol": "VBILL", "market_cap": 191970241}
+{"market_cap_rank": 172, "id": "ultima", "name": "Ultima", "symbol": "ULTIMA", "market_cap": 191682830}
+{"market_cap_rank": 173, "id": "zebec-network", "name": "Zebec Network", "symbol": "ZBCN", "market_cap": 189463954}
+{"market_cap_rank": 179, "id": "kaia", "name": "Kaia", "symbol": "KAIA", "market_cap": 186670469}
+{"market_cap_rank": 174, "id": "usa", "name": "USAT", "symbol": "USAT", "market_cap": 185328907}
+{"market_cap_rank": 148, "id": "peanut-2-2", "name": "Peanut", "symbol": "PEANUT", "market_cap": 184537139}
+{"market_cap_rank": 175, "id": "wefi", "name": "WeFi", "symbol": "WFI", "market_cap": 182835338}
+{"market_cap_rank": 176, "id": "ethereum-name-service", "name": "Ethereum Name Service", "symbol": "ENS", "market_cap": 178178081}
+{"market_cap_rank": 177, "id": "falcon-finance-ff", "name": "Falcon Finance", "symbol": "FF", "market_cap": 177935770}
+{"market_cap_rank": 178, "id": "pieverse", "name": "Pieverse", "symbol": "PIEVERSE", "market_cap": 177049783}
+{"market_cap_rank": 180, "id": "the-graph", "name": "The Graph", "symbol": "GRT", "market_cap": 174610107}
+{"market_cap_rank": 184, "id": "telcoin", "name": "Telcoin", "symbol": "TEL", "market_cap": 173794050}
+{"market_cap_rank": 182, "id": "compound-governance-token", "name": "Compound", "symbol": "COMP", "market_cap": 173785591}
+{"market_cap_rank": 181, "id": "raydium", "name": "Raydium", "symbol": "RAY", "market_cap": 168058745}
+{"market_cap_rank": 183, "id": "re-protocol-reusd", "name": "Re Protocol reUSD", "symbol": "REUSD", "market_cap": 166836823}
+{"market_cap_rank": 185, "id": "tradable-apac-diversified-finance-provider-sstn", "name": "Tradable APAC Diversified Finance Provider SSTN", "symbol": "PC0000033", "market_cap": 162500000}
+{"market_cap_rank": 299, "id": "vicicoin", "name": "ViciCoin", "symbol": "VCNT", "market_cap": 161574566}
+{"market_cap_rank": 186, "id": "bitway", "name": "Bitway", "symbol": "BTW", "market_cap": 161292091}
+{"market_cap_rank": 187, "id": "spiko-us-t-bills-money-market-fund", "name": "Spiko US T-Bills Money Market Fund", "symbol": "USTBL", "market_cap": 159594541}
+{"market_cap_rank": 188, "id": "build-on", "name": "BUILDon", "symbol": "B", "market_cap": 158837213}
+{"market_cap_rank": 189, "id": "iota", "name": "IOTA", "symbol": "IOTA", "market_cap": 157921450}
+{"market_cap_rank": 191, "id": "safo", "name": "Spiko Amundi Overnight Swap Fund", "symbol": "SAFO", "market_cap": 157315305}
+{"market_cap_rank": 190, "id": "lorenzo-protocol", "name": "Lorenzo Protocol", "symbol": "BANK", "market_cap": 157161193}
+{"market_cap_rank": 192, "id": "usdai", "name": "USDai", "symbol": "USDAI", "market_cap": 156486904}
+{"market_cap_rank": 193, "id": "axie-infinity", "name": "Axie Infinity", "symbol": "AXS", "market_cap": 154932803}
+{"market_cap_rank": 194, "id": "apyusd", "name": "apyUSD", "symbol": "APYUSD", "market_cap": 154228522}
+{"market_cap_rank": 195, "id": "dogwifcoin", "name": "dogwifhat", "symbol": "WIF", "market_cap": 154058370}
+{"market_cap_rank": 196, "id": "eigenlayer", "name": "EigenCloud (prev. EigenLayer)", "symbol": "EIGEN", "market_cap": 153304324}
+{"market_cap_rank": 197, "id": "mx-token", "name": "MX", "symbol": "MX", "market_cap": 151401502}
+{"market_cap_rank": 198, "id": "chiliz", "name": "Chiliz", "symbol": "CHZ", "market_cap": 151127854}
+{"market_cap_rank": 199, "id": "gusd", "name": "GUSD", "symbol": "GUSD", "market_cap": 149545776}
+{"market_cap_rank": 200, "id": "swissborg", "name": "SwissBorg", "symbol": "BORG", "market_cap": 148393273}
+{"market_cap_rank": 751, "id": "xpin-network", "name": "XPIN Network", "symbol": "XPIN", "market_cap": 147569606}
+{"market_cap_rank": 201, "id": "btse-token", "name": "BTSE Token", "symbol": "BTSE", "market_cap": 147416729}
+{"market_cap_rank": 202, "id": "societe-generale-forge-eurcv", "name": "EUR CoinVertible", "symbol": "EURCV", "market_cap": 146700949}
+{"market_cap_rank": 203, "id": "vision-3", "name": "Vision", "symbol": "VSN", "market_cap": 145846982}
+{"market_cap_rank": 471, "id": "loaded-lions", "name": "Loaded Lions", "symbol": "LION", "market_cap": 145708224}
+{"market_cap_rank": 204, "id": "edgex", "name": "edgeX", "symbol": "EDGE", "market_cap": 145583194}
+{"market_cap_rank": 206, "id": "apecoin", "name": "ApeCoin", "symbol": "APE", "market_cap": 144542010}
+{"market_cap_rank": 205, "id": "thorchain", "name": "THORChain", "symbol": "RUNE", "market_cap": 144536351}
+{"market_cap_rank": 207, "id": "lido-earn-eth", "name": "Lido Earn ETH", "symbol": "EARNETH", "market_cap": 144323528}
+{"market_cap_rank": 208, "id": "ecash", "name": "eCash", "symbol": "XEC", "market_cap": 142007890}
+{"market_cap_rank": 210, "id": "akash-network", "name": "Akash Network", "symbol": "AKT", "market_cap": 141863757}
+{"market_cap_rank": 209, "id": "trust-wallet-token", "name": "Trust Wallet", "symbol": "TWT", "market_cap": 141160931}
+{"market_cap_rank": 211, "id": "saturn-dollar", "name": "Saturn Dollar", "symbol": "USDAT", "market_cap": 139681518}
+{"market_cap_rank": 212, "id": "zano", "name": "Zano", "symbol": "ZANO", "market_cap": 139672922}
+{"market_cap_rank": 213, "id": "neo", "name": "NEO", "symbol": "NEO", "market_cap": 138601157}
+{"market_cap_rank": 440, "id": "holoworld", "name": "Holoworld", "symbol": "HOLO", "market_cap": 137277655}
+{"market_cap_rank": 214, "id": "theta-token", "name": "Theta Network", "symbol": "THETA", "market_cap": 136899895}
+{"market_cap_rank": 215, "id": "chain-2", "name": "Onyxcoin", "symbol": "XCN", "market_cap": 136568532}
+{"market_cap_rank": 230, "id": "the-sandbox", "name": "The Sandbox", "symbol": "SAND", "market_cap": 134958932}
+{"market_cap_rank": 217, "id": "tradable-latam-fintech-sstn", "name": "Tradable LatAm Fintech SSTN", "symbol": "PC0000097", "market_cap": 134000000}
+{"market_cap_rank": 218, "id": "decentraland", "name": "Decentraland", "symbol": "MANA", "market_cap": 133440590}
+{"market_cap_rank": 228, "id": "convex-finance", "name": "Convex Finance", "symbol": "CVX", "market_cap": 132661259}
+{"market_cap_rank": 219, "id": "strategy-pp-variable-xstock", "name": "Strategy PP Variable xStock", "symbol": "STRCX", "market_cap": 131848186}
+{"market_cap_rank": 5243, "id": "mantis", "name": "Mantis", "symbol": "M", "market_cap": 128717758}
+{"market_cap_rank": 10625, "id": "zedxion-usdz", "name": "Zedxion USDZ", "symbol": "USDZ", "market_cap": 127420685}
+{"market_cap_rank": 220, "id": "fartcoin", "name": "Fartcoin", "symbol": "FARTCOIN", "market_cap": 127286164}
+{"market_cap_rank": 221, "id": "humanity", "name": "Humanity", "symbol": "H", "market_cap": 125705160}
+{"market_cap_rank": 222, "id": "ozone-chain", "name": "Ozone Chain", "symbol": "OZO", "market_cap": 125250172}
+{"market_cap_rank": 223, "id": "havven", "name": "Synthetix", "symbol": "SNX", "market_cap": 125012355}
+{"market_cap_rank": 224, "id": "genius-3", "name": "Genius", "symbol": "GENIUS", "market_cap": 124880924}
+{"market_cap_rank": 225, "id": "cash-4", "name": "CASH", "symbol": "CASH", "market_cap": 124035961}
+{"market_cap_rank": 226, "id": "origintrail", "name": "OriginTrail", "symbol": "TRAC", "market_cap": 122888847}
+{"market_cap_rank": 452, "id": "impossible-cloud-network-token", "name": "Impossible Cloud Network Token", "symbol": "ICNT", "market_cap": 122524097}
+{"market_cap_rank": 227, "id": "shuffle-2", "name": "Shuffle", "symbol": "SHFL", "market_cap": 121962285}
+{"market_cap_rank": 229, "id": "arweave", "name": "Arweave", "symbol": "AR", "market_cap": 121793295}
+{"market_cap_rank": 231, "id": "zama", "name": "Zama", "symbol": "ZAMA", "market_cap": 119533188}
+{"market_cap_rank": 232, "id": "sosovalue", "name": "SoSoValue", "symbol": "SOSO", "market_cap": 117885912}
+{"market_cap_rank": 233, "id": "theo-short-duration-us-treasury-fund", "name": "Theo Short Duration US Treasury Fund", "symbol": "THBILL", "market_cap": 117525364}
+{"market_cap_rank": 234, "id": "gmt-token", "name": "GoMining Token", "symbol": "GOMINING", "market_cap": 116918607}
+{"market_cap_rank": 235, "id": "wemix-token", "name": "WEMIX", "symbol": "WEMIX", "market_cap": 116255551}
+{"market_cap_rank": 698, "id": "ai-analysis-token", "name": "AI Analysis Token", "symbol": "AIAT", "market_cap": 116193988}
+{"market_cap_rank": 236, "id": "avant-usd", "name": "Avant USD", "symbol": "AVUSD", "market_cap": 116007200}
+{"market_cap_rank": 237, "id": "backpack", "name": "Backpack", "symbol": "BP", "market_cap": 115852639}
+{"market_cap_rank": 238, "id": "tagger", "name": "TAGGER", "symbol": "TAG", "market_cap": 115702065}
+{"market_cap_rank": 239, "id": "apollo-diversified-credit-securitize-fund", "name": "Apollo Diversified Credit Securitize Fund", "symbol": "ACRED", "market_cap": 115084548}
+{"market_cap_rank": 240, "id": "1inch", "name": "1INCH", "symbol": "1INCH", "market_cap": 114869887}
+{"market_cap_rank": 243, "id": "derive", "name": "Derive", "symbol": "DRV", "market_cap": 114394785}
+{"market_cap_rank": 242, "id": "alpha-bulgaria-warrants", "name": "Alpha Bulgaria Warrants", "symbol": "ALFW", "market_cap": 114330001}
+{"market_cap_rank": 244, "id": "basic-attention-token", "name": "Basic Attention", "symbol": "BAT", "market_cap": 113739232}
+{"market_cap_rank": 245, "id": "stp-network", "name": "AWE Network", "symbol": "AWE", "market_cap": 112086082}
+{"market_cap_rank": 246, "id": "astherus-usdf", "name": "Aster USDF", "symbol": "USDF", "market_cap": 110677832}
+{"market_cap_rank": 247, "id": "safepal", "name": "SafePal", "symbol": "SFP", "market_cap": 110606794}
+{"market_cap_rank": 248, "id": "tradable-na-third-party-online-merchant-sstn", "name": "Tradable NA Third Party Online Merchant SSTN", "symbol": "PC0000015", "market_cap": 110225974}
+{"market_cap_rank": 676, "id": "zerobase", "name": "ZEROBASE", "symbol": "ZBT", "market_cap": 109176731}
+{"market_cap_rank": 249, "id": "frax-usd", "name": "Frax USD", "symbol": "FRXUSD", "market_cap": 108629133}
+{"market_cap_rank": 674, "id": "uquid-coin", "name": "Uquid Coin", "symbol": "UQC", "market_cap": 107992984}
+{"market_cap_rank": 250, "id": "mimblewimblecoin", "name": "MimbleWimbleCoin", "symbol": "MWC", "market_cap": 106972986}
+{"market_cap_rank": 251, "id": "tradable-latam-middle-market-lender-sstl", "name": "Tradable LatAm Middle-Market Lender SSTL", "symbol": "PC0000085", "market_cap": 106500000}
+{"market_cap_rank": 253, "id": "dydx-chain", "name": "dYdX", "symbol": "DYDX", "market_cap": 104237566}
+{"market_cap_rank": 254, "id": "standx-dusd", "name": "StandX DUSD", "symbol": "DUSD", "market_cap": 103812452}
+{"market_cap_rank": 256, "id": "vaulta", "name": "Vaulta", "symbol": "A", "market_cap": 102714619}
+{"market_cap_rank": 255, "id": "securitize-tokenized-aaa-clo-fund", "name": "Securitize Tokenized AAA CLO Fund", "symbol": "STAC", "market_cap": 102639178}
+{"market_cap_rank": 554, "id": "glidr", "name": "Glidr", "symbol": "GLIDR", "market_cap": 101802532}
+{"market_cap_rank": 257, "id": "tokenize-xchange", "name": "Tokenize Xchange", "symbol": "TKX", "market_cap": 101653377}
+{"market_cap_rank": 7393, "id": "banana-tape-wall", "name": "Banana Tape Wall", "symbol": "BTW", "market_cap": 101438376}
+{"market_cap_rank": 259, "id": "rollbit-coin", "name": "Rollbit Coin", "symbol": "RLB", "market_cap": 101007300}
+{"market_cap_rank": 241, "id": "tradable-singapore-fintech-ssl-2", "name": "Tradable Singapore Fintech SSL", "symbol": "PC0000023", "market_cap": 100846154}
+{"market_cap_rank": 260, "id": "meta-2-2", "name": "MetaDAO", "symbol": "META", "market_cap": 100390903}
+{"market_cap_rank": 261, "id": "golem", "name": "Golem", "symbol": "GLM", "market_cap": 100331016}
+{"market_cap_rank": 262, "id": "tradable-singapore-fintech-ssl", "name": "Tradable Singapore Fintech SSL", "symbol": "PC0000077", "market_cap": 100000000}
+{"market_cap_rank": 263, "id": "unity-usd", "name": "Unity USD", "symbol": "UUSD", "market_cap": 99877253}
+{"market_cap_rank": 264, "id": "ribbita-by-virtuals", "name": "Ribbita by Virtuals", "symbol": "TIBBIR", "market_cap": 99617604}
+{"market_cap_rank": 265, "id": "newton-project", "name": "AB", "symbol": "AB", "market_cap": 97116284}
+{"market_cap_rank": 266, "id": "gala", "name": "GALA", "symbol": "GALA", "market_cap": 97025621}
+{"market_cap_rank": 267, "id": "usda-2", "name": "USDa", "symbol": "USDA", "market_cap": 96180902}
+{"market_cap_rank": 268, "id": "geodnet", "name": "Geodnet", "symbol": "GEOD", "market_cap": 95494531}
+{"market_cap_rank": 269, "id": "story-2", "name": "Data Network", "symbol": "DATA", "market_cap": 94680832}
+{"market_cap_rank": 496, "id": "goplus-security", "name": "GoPlus Security", "symbol": "GPS", "market_cap": 94514840}
+{"market_cap_rank": 270, "id": "nexus-4", "name": "Nexus", "symbol": "NEX", "market_cap": 93871359}
+{"market_cap_rank": 271, "id": "circle-internet-group-ondo-tokenized-stock", "name": "Circle Internet Group (Ondo Tokenized Stock)", "symbol": "CRCLON", "market_cap": 93011423}
+{"market_cap_rank": 272, "id": "zksync", "name": "ZKsync", "symbol": "ZK", "market_cap": 92906363}
+{"market_cap_rank": 273, "id": "cheems-token", "name": "Cheems Token", "symbol": "CHEEMS", "market_cap": 92053818}
+{"market_cap_rank": 274, "id": "sentient", "name": "Sentient", "symbol": "SENT", "market_cap": 91957712}
+{"market_cap_rank": 275, "id": "kamino", "name": "Kamino", "symbol": "KMNO", "market_cap": 91804148}
+{"market_cap_rank": 276, "id": "railgun", "name": "Railgun", "symbol": "RAIL", "market_cap": 91527382}
+{"market_cap_rank": 12727, "id": "baby-claw", "name": "Baby Claw", "symbol": "BABYCLAW", "market_cap": 91376294}
+{"market_cap_rank": 278, "id": "re", "name": "RE", "symbol": "RE", "market_cap": 90914364}
+{"market_cap_rank": 282, "id": "sonic-3", "name": "Sonic", "symbol": "S", "market_cap": 90889304}
+{"market_cap_rank": 277, "id": "rif-token", "name": "Rootstock Infrastructure Framework", "symbol": "RIF", "market_cap": 90518270}
+{"market_cap_rank": 279, "id": "spacex-bstocks-tokenized-stock", "name": "SpaceX (bStocks Tokenized Stock)", "symbol": "SPCXB", "market_cap": 89346660}
+{"market_cap_rank": 280, "id": "instadapp", "name": "Fluid", "symbol": "FLUID", "market_cap": 89005425}
+{"market_cap_rank": 281, "id": "aethir", "name": "Aethir", "symbol": "ATH", "market_cap": 88614238}
+{"market_cap_rank": 283, "id": "chutes", "name": "Chutes", "symbol": "SN64", "market_cap": 87471736}

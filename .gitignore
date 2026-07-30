@@ -2,6 +2,9 @@
 __pycache__/
 *.pyc
 .env
+.vscode/
+archive/
 data/
 Other/
 old_scripts/
+notebooks/
