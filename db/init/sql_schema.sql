@@ -127,3 +127,15 @@ CREATE TABLE transform_runs (
     markets_upserted INT
 );
 CREATE INDEX idx_transform_runs_source ON transform_runs (source, id DESC);
+
+-- CoinGecko price/market-cap/volume history 
+CREATE TABLE coin_prices (
+    coin_id        TEXT NOT NULL REFERENCES coins(id),
+    ts             TIMESTAMPTZ NOT NULL,
+    granularity    TEXT NOT NULL,   -- '5min' / 'hourly' / 'daily'
+    price_usd      NUMERIC,
+    market_cap_usd NUMERIC,
+    volume_usd     NUMERIC,
+    PRIMARY KEY (coin_id, ts)
+);
+CREATE INDEX idx_coin_prices_coin ON coin_prices (coin_id, ts DESC);
