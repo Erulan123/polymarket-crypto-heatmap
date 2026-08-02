@@ -57,6 +57,29 @@ without any local machine or manual step required.
   derived and validated directly from the data, underpinning the report's methodology
   and figures (`assets/images/`).
 
+**Dashboard screenshots** (click a page to expand):
+
+<details>
+<summary>Overview</summary>
+
+![Overview page](assets/images/home_full_view.png)
+
+</details>
+
+<details>
+<summary>Normalized comparison</summary>
+
+![Normalized comparison page](assets/images/normalized_full_view.png)
+
+</details>
+
+<details>
+<summary>Market efficiency</summary>
+
+![Market efficiency page](assets/images/calibration_full_view.png)
+
+</details>
+
 ## 3. Repository structure
 
 ```
