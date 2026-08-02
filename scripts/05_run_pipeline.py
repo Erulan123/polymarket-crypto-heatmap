@@ -94,7 +94,7 @@ def run_remote_status(conn, status, scratch_dir, cutoff):
         raise SystemExit(
             f"db_state has no cutoff for status={status!r} yet - remote mode has no local "
             f"historic-fetch state to fall back to on a fresh runner. Seed a db_state row "
-            f"manually first (see Other/Documents/setup.md)."
+            f"manually first; see the Reproducibility section in README.md."
         )
 
     # Redirect 02's file I/O into this run's scratch dir - never touches data/raw or data/states.
