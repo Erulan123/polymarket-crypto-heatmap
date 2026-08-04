@@ -130,9 +130,7 @@ def render_coin_checklist(coins_df: pd.DataFrame) -> tuple:
 
     persist_state="session" is required on top of that same-keyed value= -
     without it, Streamlit drops a widget's stored value as soon as it isn't
-    rendered (which is exactly what happens to every other page's widgets
-    on a page switch), so it would silently fall back to value='s default
-    every time instead of actually surviving navigation."""
+    rendered"""
     st.header("Cryptocurrencies")
     selected = []
     for i, row in enumerate(coins_df.itertuples(), start=1):
