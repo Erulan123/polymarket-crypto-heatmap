@@ -126,12 +126,19 @@ def render_coin_checklist(coins_df: pd.DataFrame) -> tuple:
     session_state and relying on the widget to notice it's already there) -
     a page's checkboxes are being created for the first time on that page's
     first-ever render, and only reliably pick up a same-keyed value seeded
-    by a *different* page's run once value= says so directly."""
+    by a *different* page's run once value= says so directly.
+
+    persist_state="session" is required on top of that same-keyed value= -
+    without it, Streamlit drops a widget's stored value as soon as it isn't
+    rendered (which is exactly what happens to every other page's widgets
+    on a page switch), so it would silently fall back to value='s default
+    every time instead of actually surviving navigation."""
     st.header("Cryptocurrencies")
     selected = []
     for i, row in enumerate(coins_df.itertuples(), start=1):
         key = f"coin_{row.id}"
-        if st.checkbox(f"{i}. {row.name}", value=st.session_state.get(key, True), key=key):
+        if st.checkbox(f"{i}. {row.name}", value=st.session_state.get(key, True), key=key,
+                        persist_state="session"):
             selected.append(row.id)
     return tuple(selected)
 
@@ -141,14 +148,17 @@ def render_date_window(key_prefix: str = "", default_start=DEFAULT_START,
     """Split out from the coin checklist so a page can use its own date range
     under its own session_state keys - Pages 1-2 share one range (default
     key_prefix), Page 3's only makes sense from late July 2026 on, so it
-    keeps its own. Same value= reasoning as render_coin_checklist above."""
+    keeps its own. Same value= reasoning, and same need for
+    persist_state="session", as render_coin_checklist above."""
     st.header("Date window")
     default_end = default_end or today()
     start_key, end_key = f"{key_prefix}start_date", f"{key_prefix}end_date"
     start_date = st.date_input("Start date", value=st.session_state.get(start_key, default_start),
-                                key=start_key, min_value=min_value, max_value=max_value)
+                                key=start_key, min_value=min_value, max_value=max_value,
+                                persist_state="session")
     end_date = st.date_input("End date", value=st.session_state.get(end_key, default_end),
-                              key=end_key, min_value=min_value, max_value=max_value)
+                              key=end_key, min_value=min_value, max_value=max_value,
+                              persist_state="session")
     return start_date, end_date
 
 
