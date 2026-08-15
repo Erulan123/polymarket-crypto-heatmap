@@ -230,8 +230,8 @@ def upsert(cur, table, columns, rows, conflict_cols, update_cols=None, returning
     sql = f"INSERT INTO {table} ({col_list}) VALUES %s {suffix}"
     if returning:
         sql += f" RETURNING {returning}"
-        return execute_values(cur, sql, rows, page_size=5000, fetch=True)
-    execute_values(cur, sql, rows, page_size=5000)
+        return execute_values(cur, sql, rows, page_size=1000, fetch=True)
+    execute_values(cur, sql, rows, page_size=1000)
     return None
 
 

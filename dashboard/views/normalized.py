@@ -72,7 +72,7 @@ def load_bucketed_spot(coin_ids: tuple, start: str, end_exclusive: str, granular
            AVG(price_usd) AS price_usd,
            AVG(CASE WHEN {VALID_VOLUME_SQL} THEN volume_usd END) AS volume_usd
     FROM coin_prices
-    WHERE coin_id = ANY(%s) AND granularity = 'hourly' AND ts >= %s AND ts < %s
+    WHERE coin_id = ANY(%s) AND granularity IN ('hourly', '5min') AND ts >= %s AND ts < %s
     GROUP BY coin_id, bucket ORDER BY bucket
     """
     df = pd.read_sql(query, conn, params=[list(coin_ids), start, end_exclusive])
