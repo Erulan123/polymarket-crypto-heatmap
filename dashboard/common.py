@@ -41,23 +41,29 @@ BUCKET_COLOR = "#898781"  # muted gray for "No series" / "N more" / etc.
 # Pages 1-2 share one date range, bounded to when the underlying markets data
 # actually starts. Page 3 has its own, separate window (see calibration.py).
 MIN_DATE = pd.Timestamp("2020-06-01").date()
-DEFAULT_START = pd.Timestamp("2026-01-01").date()
 
 
 def today():
     return pd.Timestamp.now().date()
 
 
+# 90 days back, not since MIN_DATE/launch - the default load should be fast
+# for a casual visit; widening the range is the user's own opt-in tradeoff
+# against query time, not something the first paint should pay for.
+DEFAULT_START = today() - pd.Timedelta(days=90)
+
+
 # One market can have several snapshots over time (market_snapshot is
 # append-only); every query in this dashboard needs "the latest known state"
-# of each market, so this CTE is shared everywhere that's needed rather than
-# repeated ad hoc.
+# of each market, so this is shared everywhere that's needed rather than
+# repeated ad hoc. Reads from latest_snapshot_mv (db/init/sql_schema.sql),
+# refreshed once per pipeline run - recomputing DISTINCT ON live over the
+# whole market_snapshot table took 20-40s per query once it grew past ~1M
+# rows; the pre-computed view turns that into an indexed read.
 LATEST_SNAPSHOT_CTE = """
 WITH latest_snapshot AS (
-    SELECT DISTINCT ON (market_id) market_id, volume_num, liquidity_num, closed,
-           best_bid, best_ask, last_trade_price
-    FROM market_snapshot
-    ORDER BY market_id, updated_at DESC
+    SELECT market_id, volume_num, liquidity_num, closed, best_bid, best_ask, last_trade_price
+    FROM latest_snapshot_mv
 )
 """
 

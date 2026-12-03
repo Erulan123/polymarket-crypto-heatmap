@@ -165,6 +165,24 @@ def refresh_db_state(conn):
     conn.commit()
 
 
+def refresh_latest_snapshot(conn):
+    """latest_snapshot_mv caches the DISTINCT ON (market_id) ... ORDER BY
+    updated_at DESC query the dashboard used to recompute live on every page
+    load - across the whole market_snapshot table, that took 20-40s per
+    query. Refreshed here so it's never more than one pipeline run stale.
+    CONCURRENTLY needs its own transaction and the unique index on
+    (market_id) already created in db/init/sql_schema.sql.
+
+    Takes ~35-40s at current table size - well past Supabase's pooled
+    connection default of 10s, so statement_timeout is raised for just this
+    one statement rather than for the whole connection."""
+    with conn.cursor() as cur:
+        cur.execute("SET statement_timeout = '5min'")
+        cur.execute("REFRESH MATERIALIZED VIEW CONCURRENTLY latest_snapshot_mv")
+        cur.execute("SET statement_timeout = DEFAULT")
+    conn.commit()
+
+
 def transform(start_line):
     terms, coin_ref = load_dictionary()
     series_rows, event_rows, market_rows = {}, {}, {}
@@ -292,6 +310,7 @@ def run_transform(conn, full=False):
     record_transform_run(conn, "local", run_started_at, run_finished_at,
                           start_line, lines_read, len(market_rows))
     refresh_db_state(conn)
+    refresh_latest_snapshot(conn)
 
     print(f"snapshot rows: {n_inserted:,} inserted / {len(snapshot_rows):,} attempted "
           f"({len(snapshot_rows) - n_inserted:,} already present as exact duplicates)")

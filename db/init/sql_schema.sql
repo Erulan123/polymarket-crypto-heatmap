@@ -72,6 +72,20 @@ CREATE TABLE market_snapshot (
 );
 CREATE UNIQUE INDEX idx_market_snapshot_dedup ON market_snapshot (market_id, updated_at);
 
+-- Latest snapshot per market, precomputed. The dashboard's LATEST_SNAPSHOT_CTE
+-- (dashboard/common.py) used to run this same DISTINCT ON live against the
+-- whole market_snapshot table on every query - fine at first, but 20-40s per
+-- query once the table passed ~1M rows. Refreshed once per pipeline run
+-- (scripts/04_sql_transform.py's refresh_latest_snapshot()), so it's never
+-- more than one run stale. The unique index is required for
+-- REFRESH MATERIALIZED VIEW CONCURRENTLY to not lock out readers mid-refresh.
+CREATE MATERIALIZED VIEW latest_snapshot_mv AS
+SELECT DISTINCT ON (market_id) market_id, volume_num, liquidity_num, closed,
+       best_bid, best_ask, last_trade_price
+FROM market_snapshot
+ORDER BY market_id, updated_at DESC;
+CREATE UNIQUE INDEX idx_latest_snapshot_mv_market ON latest_snapshot_mv (market_id);
+
 -- Pre-aggregated fact table the dashboard reads from. Populated by a SQL
 -- view/aggregation step on top of market_snapshot, not by 04_sql_transform.py.
 CREATE TABLE coin_activity (

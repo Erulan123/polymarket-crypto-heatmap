@@ -135,6 +135,7 @@ def run_remote_status(conn, status, scratch_dir, cutoff):
     sql_transform.record_transform_run(conn, "remote", run_started_at, run_finished_at,
                                         0, lines_read, len(market_rows))
     refresh_db_state_remote(conn, status, run_started_at)
+    sql_transform.refresh_latest_snapshot(conn)
 
     total_fetched = result["total_fetched"] + result["overshoot_fetched"]
     print(f"  {status}: {n_matched}/{total_fetched} fetched markets matched  "
