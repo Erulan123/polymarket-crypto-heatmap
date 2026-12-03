@@ -5,7 +5,12 @@ cryptocurrencies are most "popular" on [Polymarket](https://polymarket.com/crypt
 measured through prediction-market trading activity (volume, liquidity, number of
 markets) rather than price alone.
 
-**Live dashboard:** https://polymarket-crypto-heatmap.streamlit.app
+> **Project status: finished and archived.** The pipeline ran from July to September 2026.
+> The database and the hosted dashboard have since been shut down, so there is no live
+> version. The screenshots below show the dashboard as it ran. You can still run everything
+> locally with Docker (see §6–§9).
+
+![Overview page of the dashboard](assets/images/home_full_view.png)
 
 ## 1. Overview
 
@@ -21,8 +26,8 @@ project:
    drillable treemap and time-bucketed heatmap, and compares it against real-world
    price/volume trends and market-efficiency metrics.
 
-The whole pipeline runs unattended: two GitHub Actions cron jobs keep the database fresh
-without any local machine or manual step required.
+While it was live, the whole pipeline ran unattended: two GitHub Actions cron jobs kept the
+database fresh without any local machine or manual step required.
 
 ## 2. Main implemented features
 
@@ -41,8 +46,8 @@ without any local machine or manual step required.
 - **CoinGecko price sync** (`scripts/06_coin_gecko_fetch.py`) storing per-coin
   price/market-cap/volume history at adaptive granularity (5-minute / hourly / daily).
 - **Automated scheduling** via two independent GitHub Actions workflows (market polling
-  every 2 hours, price polling every 12 hours), writing directly to the production
-  database — no local machine involved.
+  and price polling, each every 12 hours), writing directly to the production
+  database — no local machine involved. Both are now disabled (see §10).
 - **Streamlit dashboard** with three pages:
   - **Overview** — a drillable coin → series → event → market treemap, a cross-coin
     volume-share heatmap over time, and a per-coin volume/market-count line chart.
@@ -57,14 +62,7 @@ without any local machine or manual step required.
   derived and validated directly from the data, underpinning the report's methodology
   and figures (`assets/images/`).
 
-**Dashboard screenshots** (click a page to expand):
-
-<details>
-<summary>Overview</summary>
-
-![Overview page](assets/images/home_full_view.png)
-
-</details>
+**Other dashboard pages** (click to expand; the Overview page is shown at the top):
 
 <details>
 <summary>Normalized comparison</summary>
@@ -85,8 +83,8 @@ without any local machine or manual step required.
 ```
 polymarket-crypto-heatmap/
 ├── .github/workflows/          # Scheduled GitHub Actions (see §10)
-│   ├── poll_markets.yml        # Runs the market pipeline every 2 hours
-│   └── poll_prices.yml         # Runs the CoinGecko price sync every 12 hours
+│   ├── poll_markets.yml        # Runs the market pipeline every 12 hours (now disabled)
+│   └── poll_prices.yml         # Runs the CoinGecko price sync every 12 hours (now disabled)
 ├── assets/
 │   ├── crypto_dictionary_top7.jsonl    # Production coin dictionary (id/name/symbol)
 │   ├── crypto_dictionary_top300.jsonl  # Exploratory dictionary used to find the cliff
@@ -337,15 +335,18 @@ pipeline out.
 
 ## 10. Deployment and scheduling
 
-- **Dashboard:** deployed on [Streamlit Community Cloud](https://polymarket-crypto-heatmap.streamlit.app),
-  pointed at the production Supabase database via Streamlit Cloud's secrets manager.
-  Redeploys automatically on pushes to `main` (Streamlit Cloud's standard behavior for a
-  connected repo).
-- **Market pipeline:** `.github/workflows/poll_markets.yml` runs
-  `python scripts/05_run_pipeline.py --target remote --status both` every 2 hours via a
+This describes the deployment as it ran from July to September 2026. The Supabase
+database and the Streamlit app have been shut down, and both workflows are disabled in the
+repository's Actions tab. To run it again, follow §11 and re-enable the workflows there.
+
+- **Dashboard:** deployed on Streamlit Community Cloud, pointed at the production Supabase
+  database via Streamlit Cloud's secrets manager. Redeployed automatically on pushes to
+  `main` (Streamlit Cloud's standard behavior for a connected repo).
+- **Market pipeline:** `.github/workflows/poll_markets.yml` ran
+  `python scripts/05_run_pipeline.py --target remote --status both` every 12 hours via a
   GitHub Actions cron trigger (plus manual `workflow_dispatch`), writing to
   `secrets.DATABASE_URL` (the production Supabase instance) — no local machine involved.
-- **Price sync:** `.github/workflows/poll_prices.yml` runs
+- **Price sync:** `.github/workflows/poll_prices.yml` ran
   `python scripts/06_coin_gecko_fetch.py` every 12 hours the same way.
 - Both workflows install only `scripts/github_requirements.txt` (a minimal dependency
   set), not the full `requirements.txt`, to keep CI cold-starts fast.
@@ -353,7 +354,7 @@ pipeline out.
 ## 11. First-time cloud setup (Supabase, Streamlit Cloud, GitHub Actions)
 
 One-time, browser-based steps to go from a local Docker setup to the cloud deployment
-described in §10. Exact menu wording in each provider's dashboard may change over time;
+described in §10, if you want to run it again yourself. Exact menu wording in each provider's dashboard may change over time;
 these are the general steps, not a click-by-click walkthrough.
 
 **Supabase (production Postgres):**
@@ -396,8 +397,8 @@ these are the general steps, not a click-by-click walkthrough.
   full breakdown.
 - **`coin_activity` is unused.** The schema defines a pre-aggregated `coin_activity`
   table, intended to be populated by a separate SQL aggregation step on top of
-  `market_snapshot`. That aggregation step was not implemented; the dashboard queries
-  `market_snapshot` directly instead.
+  `market_snapshot`. That aggregation step was not implemented; the dashboard reads the latest state of each
+  market from the `latest_snapshot_mv` materialized view on top of `market_snapshot` instead.
 - **Snapshot density is recent.** The Market Efficiency dashboard page notes that
   snapshot polling only became dense enough for meaningful calibration/lifecycle curves
   from late July 2026 onward; earlier data has too few snapshots per market.
